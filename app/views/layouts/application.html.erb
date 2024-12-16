@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Minesweeper Board</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <%= csrf_meta_tags %>
+    <%= csp_meta_tag %>
+
+    <%= stylesheet_link_tag "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css",
+                            integrity: "sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==",
+                            crossorigin: "anonymous",
+                            referrerpolicy: "no-referrer",
+                            media: "all" %>
+    <%= javascript_include_tag 'jquery/dist/jquery.js' %>
+    <%= stylesheet_link_tag "application" %>
+    <%= javascript_include_tag "application", type: "module" %>
+  </head>
+
+  <body>
+  <div class="p-5">
+    <h1 class="text-center font-bold text-2xl border-b-2 py-4">Minesweeper Board</h1>
+    <%= render partial: 'alerts/flash' %>
+
+    <%= yield %>
+  </div>
+  </body>
+</html>
